@@ -2,7 +2,7 @@
   <img src="assets/yabbok-banner.jpg" alt="avodahrwx — Faith · Service · Code. Jacob holds on for a blessing by the Yabbok at dawn. The Unix signature reads -rwsr-xr-x." width="100%">
 </p>
 
-**Avodah** (עבודה) is Hebrew for service, work, or worship. The `rwx` on the end is the Unix permission bits.
+**Avodah** (עבודה) is Hebrew for service, work, or worship.
 
 ### Windows desktop
 
