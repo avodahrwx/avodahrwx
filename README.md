@@ -20,6 +20,8 @@
 | [yasb-addons-prefs](https://github.com/avodahrwx/yasb-addons-prefs) | Settings panel: your theme's and widgets' options in one place, no config editing |
 | [yasb-addons-displays](https://github.com/avodahrwx/yasb-addons-displays) | Monitor widget: Win+P layouts, brightness, resolution, refresh rate and HDR from the bar |
 | [yasb-addons-drives](https://github.com/avodahrwx/yasb-addons-drives) | Drive widget: how full each volume is and how healthy each disk is |
+| [yasb-addons-tasks](https://github.com/avodahrwx/yasb-addons-tasks) | Todo widget: your TickTick or Todoist tasks on the bar, to tick off or add to |
+| [yasb-uxlint](https://github.com/avodahrwx/yasb-uxlint) | UX linter for YASB 3 addons: renders them the way users see them and flags what gets in the way |
 
 ### Themes
 
